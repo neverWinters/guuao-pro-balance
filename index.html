@@ -1,5 +1,5 @@
 <!doctype html><html lang="es-VE"><head>
-<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Qomgq9MDymvTxhizJ/1XjJAr4+crllXWhCFZ4/+YqZk='; style-src 'self' 'unsafe-inline'; media-src 'self'; img-src 'self' data: blob:; font-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-JlpHA97QAFfsak6NZeqxpEKpKcRFQs2jGSc1nOIlKtM='; style-src 'self' 'unsafe-inline'; media-src 'self'; img-src 'self' data: blob:; font-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#090e16">
 <title>GUUAO Pro Balance · Evaluación de ingreso</title>
 <meta name="description" content="Completa la ficha del gimnasio y comprueba cómo cambia tu programa de cuatro semanas, tu primera sesión y tus comidas. Demostración con datos ficticios.">
@@ -336,6 +336,9 @@ SOFTWARE.
 --><script>(()=>{const cfg={"escritorio":{"style":["./escritorio-a0ddc350c7256d.css","sha256-oN3DUMclbZDzKd4xguAM918MPWlAeJMCm6k/NmThrt8="],"script":["./escritorio-018e5cf62ceda1.js","sha256-AY5c9iztoXcY5QTZRcQx71ZW0QecjpoCzSR6TzXLzhk="]},"movil":{"style":["./movil-0832b64a5b95e0.css","sha256-CDK2SluV4ESL3hLO3dZ9iaDVCpuMYuHbKQXKC58Myx8="],"script":["./movil-2bc775bd5740c6.js","sha256-K8d1vVdAxrcCAAGW+yQHJAiFtlJ6Ix9oRIg4kvPLVI8="]}};
 const mobile=matchMedia('(max-width:640px),(pointer:coarse) and (max-height:620px)').matches;
 const files=mobile?cfg.movil:cfg.escritorio;
+const route=new URLSearchParams(location.search);
+const cover=route.get('ejemplos')==='1'?'platos-y-sala/310d9e6a33da21ace7.webp':route.get('ficha')==='1'||route.get('guia')==='1'?'platos-y-sala/c93a10195d9bcd4cc0.webp':'';
+if(cover){const image=document.createElement('link');image.rel='preload';image.as='image';image.href=cover;image.type='image/webp';document.head.appendChild(image)}
 const box=document.getElementById('entrada');
 const fail=()=>{if(box?.isConnected){box.textContent='No pudimos cargar Balance.';const link=document.createElement('a');link.textContent='Volver a intentar';link.href=location.href;box.appendChild(link)}};
 const style=document.createElement('link');style.rel='stylesheet';style.href=files.style[0];style.integrity=files.style[1];style.onerror=fail;document.head.appendChild(style);
