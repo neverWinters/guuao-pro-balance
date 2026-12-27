@@ -1,5 +1,5 @@
 <!doctype html><html lang="es-VE"><head>
-<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-gqU7AuQaw6EBMphyYr6jMpMZDtUU8q96UQGqSCaqMok='; style-src 'self' 'unsafe-inline'; media-src 'self'; img-src 'self' data: blob:; font-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-5AgUlr+9d8RXqm4ETnepTQRRmhqE9FhugZyXX9rvUEA='; style-src 'self' 'unsafe-inline'; media-src 'self'; img-src 'self' data: blob:; font-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#090e16">
 <title>GUUAO Pro Balance · Tu día</title>
 <meta name="description" content="Mira tu rutina de gimnasio, el primer ejercicio y las comidas de hoy. Demostración con datos ficticios.">
@@ -333,11 +333,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
---><script>(()=>{const cfg={"escritorio":{"style":["./escritorio-1ac2b4021f112f.css","sha256-GsK0Ah8RL4Xu5QktoFbNrDkBMy3aBILPmw5p471Kn3A="],"script":["./escritorio-3d7dadb1284bb0.js","sha256-PX2tsShLsOylUjcXOMU7383pgOuHdMhT7mCGSD7Hq/U="]},"movil":{"style":["./movil-a9a4fdf1969f23.css","sha256-qaT98ZafI91SMel0OC5Io8TDjl2HagJnjQWAkGm6mJw="],"script":["./movil-6f6be02a5a938e.js","sha256-b2vgKlqTjsa2jqet0rNEphPmK1BpkhTiiCodhjAt1w4="]}};
+--><script>(()=>{const cfg={"escritorio":{"style":["./escritorio-e556be55ffbba2.css","sha256-5Va+Vf+7ou43ItBjVX93h44i3C+pguecRLPkRElArRk="],"script":["./escritorio-67225ab8c400d1.js","sha256-ZyJauMQA0ecn8llEKGy3LowhI+RRsTdnTWeM06rdZpw="]},"movil":{"style":["./movil-ab8c2da16eb713.css","sha256-q4wtoW63E0dzT1lFSOJ6+KHpg0Cr+6mE49+MyoXy/gc="],"script":["./movil-388c0dedc24ccb.js","sha256-OIwN7cJMy8aUttlPUOimz9g8bIvrSsqwNyp63nruYUg="]}};
 const mobile=matchMedia('(max-width:640px),(pointer:coarse) and (max-height:620px)').matches;
 const files=mobile?cfg.movil:cfg.escritorio;
 const route=new URLSearchParams(location.search);
-const cover=route.get('tienda')==='gym'||route.get('tienda')==='suplementos'?'platos-y-sala/cb4c3ffc1f1f13291d.webp':route.get('panel')==='luis'?'platos-y-sala/ccd95e5a01c3a603fa.webp':route.get('panel')==='ana'||route.get('ejemplos')==='1'?'platos-y-sala/310d9e6a33da21ace7.webp':route.get('ficha')==='1'||route.get('guia')==='1'?'platos-y-sala/c93a10195d9bcd4cc0.webp':'';
+const cover=route.get('sala')==='serie'?'extension-09.webp':route.get('tienda')==='gym'||route.get('tienda')==='suplementos'?'platos-y-sala/cb4c3ffc1f1f13291d.webp':route.get('panel')==='luis'?'platos-y-sala/ccd95e5a01c3a603fa.webp':route.get('panel')==='ana'||route.get('ejemplos')==='1'?'platos-y-sala/310d9e6a33da21ace7.webp':route.get('ficha')==='1'||route.get('guia')==='1'?'platos-y-sala/c93a10195d9bcd4cc0.webp':'';
 if(cover){const image=document.createElement('link');image.rel='preload';image.as='image';image.href=cover;image.type='image/webp';document.head.appendChild(image)}
 const box=document.getElementById('entrada');
 const fail=()=>{if(box?.isConnected){box.textContent='No pudimos cargar Balance.';const link=document.createElement('a');link.textContent='Volver a intentar';link.href=location.href;box.appendChild(link)}};
